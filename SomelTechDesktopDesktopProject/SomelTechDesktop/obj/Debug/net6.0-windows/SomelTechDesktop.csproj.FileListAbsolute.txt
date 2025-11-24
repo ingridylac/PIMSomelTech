@@ -1,4 +1,0 @@
-C:\Documents\SomelTechDesktopDesktopProject\SomelTechDesktop\obj\Debug\net6.0-windows\SomelTechDesktop.GeneratedMSBuildEditorConfig.editorconfig
-C:\Documents\SomelTechDesktopDesktopProject\SomelTechDesktop\obj\Debug\net6.0-windows\SomelTechDesktop.AssemblyInfoInputs.cache
-C:\Documents\SomelTechDesktopDesktopProject\SomelTechDesktop\obj\Debug\net6.0-windows\SomelTechDesktop.AssemblyInfo.cs
-C:\Documents\SomelTechDesktopDesktopProject\SomelTechDesktop\obj\Debug\net6.0-windows\SomelTechDesktop.csproj.CoreCompileInputs.cache
