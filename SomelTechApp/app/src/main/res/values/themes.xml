@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.SomelTech" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:colorBackground">@color/somel_dark_bg</item>
+
+        <item name="colorPrimary">@color/somel_nav_bg</item>
+        <item name="colorPrimaryVariant">@color/somel_card_bg</item>
+        <item name="colorOnPrimary">@color/somel_text_primary</item>
+
+        <item name="colorSecondary">@color/somel_accent</item>
+        <item name="colorOnSecondary">@color/somel_text_primary</item>
+
+        <!-- Cor padrão de texto -->
+        <item name="android:textColorPrimary">@color/somel_text_primary</item>
+
+        <!-- Botões/inputs -->
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+
+        <!-- Status bar escura -->
+        <item name="android:statusBarColor">@color/somel_nav_bg</item>
+    </style>
+
+</resources>

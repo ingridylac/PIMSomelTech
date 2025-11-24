@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/somel_dark_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Minha Conta"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/somel_text_primary"
+        android:padding="16dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/txtNomeCliente"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Olá, cliente!"
+                android:textColor="@color/somel_text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Segurança"
+                android:textStyle="bold"
+                android:textColor="@color/somel_text_secondary"
+                android:layout_marginTop="24dp" />
+
+            <TextView
+                android:id="@+id/txtAlterarSenha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Alterar senha"
+                android:textColor="@color/somel_text_primary"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/txtAlterarVencimento"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Alterar dia de vencimento"
+                android:textColor="@color/somel_text_primary"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Preferências"
+                android:textStyle="bold"
+                android:textColor="@color/somel_text_secondary"
+                android:layout_marginTop="24dp" />
+
+            <!-- PRIMEIRO SWITCH -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Usar biometria"
+                    android:textColor="@color/somel_text_primary" />
+
+                <Switch
+                    android:id="@+id/switchBiometria"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+            </LinearLayout>
+
+            <!-- SEGUNDO SWITCH -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Receber notificações"
+                    android:textColor="@color/somel_text_primary" />
+
+                <Switch
+                    android:id="@+id/switchNotificacoes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/somel_nav_bg"
+        app:menu="@menu/bottom_nav_menu" />
+
+</LinearLayout>

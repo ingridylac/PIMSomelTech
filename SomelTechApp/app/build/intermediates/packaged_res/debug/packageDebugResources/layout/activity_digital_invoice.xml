@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/somel_dark_bg"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fatura digital"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/somel_text_primary" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Selecione como deseja receber sua fatura:"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/somel_text_secondary" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="E-mail atual:"
+        android:layout_marginTop="24dp"
+        android:textColor="@color/somel_text_secondary" />
+
+    <TextView
+        android:id="@+id/txtEmailAtual"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="cliente@exemplo.com"
+        android:textColor="@color/somel_text_primary" />
+
+    <Button
+        android:id="@+id/btnAlterarEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Alterar e-mail"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Receber por WhatsApp"
+        android:layout_marginTop="24dp"
+        android:textColor="@color/somel_text_primary" />
+
+    <Switch
+        android:id="@+id/switchWhatsApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notificações do app"
+        android:layout_marginTop="24dp"
+        android:textColor="@color/somel_text_primary" />
+
+    <Switch
+        android:id="@+id/switchAppNotifications"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/somel_nav_bg"
+        app:menu="@menu/bottom_nav_menu" />
+
+</LinearLayout>

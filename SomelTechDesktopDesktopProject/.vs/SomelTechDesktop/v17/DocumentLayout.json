@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Documents\\SomelTechDesktopDesktopProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\views\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\views\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|C:\\Documents\\SomelTechDesktopDesktopProject\\someltechdesktop\\views\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\views\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\views\\frmsuporteia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\views\\frmsuporteia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\services\\api\\supportapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\services\\api\\supportapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\services\\api\\supportapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\services\\api\\supportapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\views\\equipamentosclienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\views\\equipamentosclienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\services\\equipmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\services\\equipmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\models\\equipamentocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\models\\equipamentocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\views\\cliente360form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\views\\cliente360form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|C:\\Documents\\SomelTechDesktopDesktopProject\\someltechdesktop\\views\\cliente360form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\views\\cliente360form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\views\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\views\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|C:\\Documents\\SomelTechDesktopDesktopProject\\someltechdesktop\\views\\ticketsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\views\\ticketsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|c:\\documents\\someltechdesktopdesktopproject\\someltechdesktop\\views\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1B2A4C-3B5C-4C1E-A1C3-1234567890AB}|SomelTechDesktop\\SomelTechDesktop.csproj|solutionrelative:someltechdesktop\\views\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmSuporteIA.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\FrmSuporteIA.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Views\\FrmSuporteIA.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\FrmSuporteIA.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Views\\FrmSuporteIA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T02:42:54.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SupportApiClient.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Services\\Api\\SupportApiClient.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Services\\Api\\SupportApiClient.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Services\\Api\\SupportApiClient.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Services\\Api\\SupportApiClient.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T02:28:43.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SupportApiModels.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Services\\Api\\SupportApiModels.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Services\\Api\\SupportApiModels.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Services\\Api\\SupportApiModels.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Services\\Api\\SupportApiModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T02:27:39.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainMenuForm.cs [Projeto]",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\MainMenuForm.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Views\\MainMenuForm.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\MainMenuForm.cs [Projeto]",
+              "RelativeToolTip": "SomelTechDesktop\\Views\\MainMenuForm.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T21:08:37.627Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainMenuForm.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\MainMenuForm.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Views\\MainMenuForm.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\MainMenuForm.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Views\\MainMenuForm.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAowHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T21:08:53.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EquipamentoCliente.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Models\\EquipamentoCliente.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Models\\EquipamentoCliente.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Models\\EquipamentoCliente.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Models\\EquipamentoCliente.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T18:13:01.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cliente360Form.cs [Design]",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\Cliente360Form.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Views\\Cliente360Form.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\Cliente360Form.cs [Design]",
+              "RelativeToolTip": "SomelTechDesktop\\Views\\Cliente360Form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:11:46.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EquipamentosClienteForm.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\EquipamentosClienteForm.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Views\\EquipamentosClienteForm.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\EquipamentosClienteForm.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Views\\EquipamentosClienteForm.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAAAmwEUBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T22:07:30.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EquipmentService.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Services\\EquipmentService.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Services\\EquipmentService.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Services\\EquipmentService.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Services\\EquipmentService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAWwCwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T22:06:54.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cliente360Form.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\Cliente360Form.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Views\\Cliente360Form.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\Cliente360Form.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Views\\Cliente360Form.cs",
+              "ViewState": "AgIAANECAAAAAAAAAAAQwNIDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T21:07:08.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DashboardForm.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Views\\DashboardForm.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\DashboardForm.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Views\\DashboardForm.cs",
+              "ViewState": "AgIAANwAAAAAAAAAAAAIwPcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T21:45:35.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Services\\TicketService.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Services\\TicketService.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Services\\TicketService.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAowJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T20:41:44.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TicketsForm.cs [Projeto]",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\TicketsForm.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Views\\TicketsForm.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\TicketsForm.cs [Projeto]",
+              "RelativeToolTip": "SomelTechDesktop\\Views\\TicketsForm.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T20:29:22.458Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Program.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Program.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Program.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:32.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SomelTechDesktop\\Views\\LoginForm.cs",
+              "ToolTip": "C:\\Documents\\SomelTechDesktopDesktopProject\\SomelTechDesktop\\Views\\LoginForm.cs",
+              "RelativeToolTip": "SomelTechDesktop\\Views\\LoginForm.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAwwKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:11:39.017Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Documents\\SomelTechProject\\SomelTechProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\services\\iiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\services\\iiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\services\\iaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\services\\iaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\controllers\\api\\supportapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\controllers\\api\\supportapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\models\\iasessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\models\\iasessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\controllers\\api\\planoapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\controllers\\api\\planoapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\controllers\\api\\clienteapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\controllers\\api\\clienteapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\controllers\\api\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\controllers\\api\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\viewmodels\\api\\supportapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\viewmodels\\api\\supportapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\viewmodels\\api\\planoapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\viewmodels\\api\\planoapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\viewmodels\\api\\dashboardapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\viewmodels\\api\\dashboardapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\viewmodels\\api\\loginapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\viewmodels\\api\\loginapimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\someltechproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\someltechproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\data\\someltechcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\data\\someltechcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\controllers\\supportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\controllers\\supportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\models\\assinatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\models\\assinatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\models\\vwstatusassinaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\models\\vwstatusassinaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\models\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\models\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|c:\\documents\\someltechproject\\someltechproject\\someltechproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{012B99EF-28F5-4B4B-A437-2B63338EB681}|SomelTechProject\\SomelTechProject.csproj|solutionrelative:someltechproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IASessao.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\IASessao.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Models\\IASessao.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\IASessao.cs",
+              "RelativeToolTip": "SomelTechProject\\Models\\IASessao.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:26:36.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClienteApiController.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\Api\\ClienteApiController.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Controllers\\Api\\ClienteApiController.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\Api\\ClienteApiController.cs",
+              "RelativeToolTip": "SomelTechProject\\Controllers\\Api\\ClienteApiController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:04:27.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlanoApiController.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\Api\\PlanoApiController.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Controllers\\Api\\PlanoApiController.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\Api\\PlanoApiController.cs",
+              "RelativeToolTip": "SomelTechProject\\Controllers\\Api\\PlanoApiController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvy0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:05:57.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SupportApiController.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\Api\\SupportApiController.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Controllers\\Api\\SupportApiController.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\Api\\SupportApiController.cs",
+              "RelativeToolTip": "SomelTechProject\\Controllers\\Api\\SupportApiController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:05:29.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IIAService.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Services\\IIAService.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Services\\IIAService.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Services\\IIAService.cs",
+              "RelativeToolTip": "SomelTechProject\\Services\\IIAService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:42:22.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IAService.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Services\\IAService.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Services\\IAService.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Services\\IAService.cs",
+              "RelativeToolTip": "SomelTechProject\\Services\\IAService.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAUwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:29:11.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthApiController.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\Api\\AuthApiController.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Controllers\\Api\\AuthApiController.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\Api\\AuthApiController.cs",
+              "RelativeToolTip": "SomelTechProject\\Controllers\\Api\\AuthApiController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:06:20.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SupportApiModels.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\ViewModels\\Api\\SupportApiModels.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\ViewModels\\Api\\SupportApiModels.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\ViewModels\\Api\\SupportApiModels.cs",
+              "RelativeToolTip": "SomelTechProject\\ViewModels\\Api\\SupportApiModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:10:04.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\Usuario.cs",
+              "RelativeToolTip": "SomelTechProject\\Models\\Usuario.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T00:41:29.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlanoApiModels.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\ViewModels\\Api\\PlanoApiModels.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\ViewModels\\Api\\PlanoApiModels.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\ViewModels\\Api\\PlanoApiModels.cs",
+              "RelativeToolTip": "SomelTechProject\\ViewModels\\Api\\PlanoApiModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:09:08.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DashboardApiModels.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\ViewModels\\Api\\DashboardApiModels.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\ViewModels\\Api\\DashboardApiModels.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\ViewModels\\Api\\DashboardApiModels.cs",
+              "RelativeToolTip": "SomelTechProject\\ViewModels\\Api\\DashboardApiModels.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:08:30.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginApiModels.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\ViewModels\\Api\\LoginApiModels.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\ViewModels\\Api\\LoginApiModels.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\ViewModels\\Api\\LoginApiModels.cs",
+              "RelativeToolTip": "SomelTechProject\\ViewModels\\Api\\LoginApiModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:07:29.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SomelTechProject.csproj",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\SomelTechProject.csproj",
+              "RelativeDocumentMoniker": "SomelTechProject\\SomelTechProject.csproj",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\SomelTechProject.csproj",
+              "RelativeToolTip": "SomelTechProject\\SomelTechProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-24T01:00:38.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SomelTechProject\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAowBABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:51:48.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Assinatura.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\Assinatura.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Models\\Assinatura.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\Assinatura.cs",
+              "RelativeToolTip": "SomelTechProject\\Models\\Assinatura.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:46:53.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SomelTechContext.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Data\\SomelTechContext.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Data\\SomelTechContext.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Data\\SomelTechContext.cs",
+              "RelativeToolTip": "SomelTechProject\\Data\\SomelTechContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:29:28.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SomelTechProject\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "SomelTechProject\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAiwLAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T22:52:14.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\Cliente.cs",
+              "RelativeToolTip": "SomelTechProject\\Models\\Cliente.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T00:12:24.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SupportController.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\SupportController.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Controllers\\SupportController.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Controllers\\SupportController.cs",
+              "RelativeToolTip": "SomelTechProject\\Controllers\\SupportController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAAAIsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:47:19.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "VwStatusAssinaturas.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\VwStatusAssinaturas.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Models\\VwStatusAssinaturas.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\VwStatusAssinaturas.cs",
+              "RelativeToolTip": "SomelTechProject\\Models\\VwStatusAssinaturas.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:46:00.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TicketStatus.cs",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\TicketStatus.cs",
+              "RelativeDocumentMoniker": "SomelTechProject\\Models\\TicketStatus.cs",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\Models\\TicketStatus.cs",
+              "RelativeToolTip": "SomelTechProject\\Models\\TicketStatus.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T04:45:35.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\appsettings.json",
+              "RelativeDocumentMoniker": "SomelTechProject\\appsettings.json",
+              "ToolTip": "C:\\Documents\\SomelTechProject\\SomelTechProject\\SomelTechProject\\appsettings.json",
+              "RelativeToolTip": "SomelTechProject\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T04:29:39.637Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cinzas principais -->
+    <color name="somel_dark_bg">#121212</color>
+    <color name="somel_card_bg">#2C2C2C</color>
+    <color name="somel_light_bg">#F5F5F5</color>
+
+    <!-- Texto -->
+    <color name="somel_text_primary">#FFFFFF</color>
+    <color name="somel_text_secondary">#CCCCCC</color>
+
+    <!-- Acentos -->
+    <color name="somel_accent">#9E9E9E</color>
+    <color name="somel_accent_light">#BDBDBD</color>
+    <color name="somel_success">#4CAF50</color>
+    <color name="somel_warning">#FFC107</color>
+
+    <!-- Bottom nav -->
+    <color name="somel_nav_bg">#1E1E1E</color>
+    <color name="somel_nav_icon">#BDBDBD</color>
+    <color name="somel_nav_icon_active">#FFFFFF</color>
+</resources>

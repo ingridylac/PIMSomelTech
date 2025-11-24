@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Início" />
+
+    <item
+        android:id="@+id/nav_bills"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Faturas" />
+
+    <item
+        android:id="@+id/nav_support"
+        android:icon="@android:drawable/ic_menu_help"
+        android:title="Suporte" />
+
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Conta" />
+</menu>

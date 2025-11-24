@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_bills.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_bills.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_account.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_account.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_change_due_date.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_change_due_date.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_bill_payment.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_bill_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_support.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_support.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_change_password.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_digital_invoice.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_digital_invoice.xml"
+    },
+    {
+        "merged": "com.someltech.app-debug-4:/layout_activity_account.xml.flat",
+        "source": "com.someltech.app-main-6:/layout/activity_account.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-debug-4:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Ingridy\\.gradle\\daemon\\9.0-milestone-1\\com.someltech.app-main-6:\\menu\\bottom_nav_menu.xml"
+    }
+]

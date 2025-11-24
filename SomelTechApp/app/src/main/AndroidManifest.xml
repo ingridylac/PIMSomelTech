@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:label="SomelTechApp"
+        android:theme="@style/Theme.SomelTech">
+
+        <activity
+            android:name=".ui.ChangeDueDateActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.ChangePasswordActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.AccountActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.DigitalInvoiceActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.BillPaymentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.BillsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.SupportActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

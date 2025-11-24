@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="somel_accent">#9E9E9E</color>
+    <color name="somel_accent_light">#BDBDBD</color>
+    <color name="somel_card_bg">#2C2C2C</color>
+    <color name="somel_dark_bg">#121212</color>
+    <color name="somel_light_bg">#F5F5F5</color>
+    <color name="somel_nav_bg">#1E1E1E</color>
+    <color name="somel_nav_icon">#BDBDBD</color>
+    <color name="somel_nav_icon_active">#FFFFFF</color>
+    <color name="somel_success">#4CAF50</color>
+    <color name="somel_text_primary">#FFFFFF</color>
+    <color name="somel_text_secondary">#CCCCCC</color>
+    <color name="somel_warning">#FFC107</color>
+    <style name="Theme.SomelTech" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:colorBackground">@color/somel_dark_bg</item>
+
+        <item name="colorPrimary">@color/somel_nav_bg</item>
+        <item name="colorPrimaryVariant">@color/somel_card_bg</item>
+        <item name="colorOnPrimary">@color/somel_text_primary</item>
+
+        <item name="colorSecondary">@color/somel_accent</item>
+        <item name="colorOnSecondary">@color/somel_text_primary</item>
+
+        
+        <item name="android:textColorPrimary">@color/somel_text_primary</item>
+
+        
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+
+        
+        <item name="android:statusBarColor">@color/somel_nav_bg</item>
+    </style>
+</resources>

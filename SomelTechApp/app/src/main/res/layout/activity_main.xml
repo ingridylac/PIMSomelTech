@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/somel_dark_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Cabeçalho -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/txtBemVindo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Olá, cliente!"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/somel_text_primary" />
+    </LinearLayout>
+
+    <!-- Conteúdo scrollável -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Consumo -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:background="@color/somel_card_bg">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="50%"
+                    android:textSize="22sp"
+                    android:textColor="@color/somel_text_primary" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:text="Você consumiu 50% da sua internet"
+                    android:textSize="14sp"
+                    android:textColor="@color/somel_text_secondary" />
+            </LinearLayout>
+
+            <!-- “Detalhes do meu plano” e cards -->
+            <!-- Aqui você pode ir refinando depois -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Atalhos"
+                android:textColor="@color/somel_text_primary"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp" />
+
+            <!-- botões atalhos -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="3"
+                android:layout_marginTop="8dp">
+
+                <Button
+                    android:id="@+id/btnAtalhoSegundaVia"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="2ª via"
+                    android:backgroundTint="@color/somel_card_bg"
+                    android:textColor="@color/somel_text_primary" />
+
+                <Button
+                    android:id="@+id/btnAtalhoSuporte"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="Suporte"
+                    android:backgroundTint="@color/somel_card_bg"
+                    android:textColor="@color/somel_text_primary" />
+
+                <Button
+                    android:id="@+id/btnAtalhoAlterarPlano"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="Alterar plano"
+                    android:backgroundTint="@color/somel_card_bg"
+                    android:textColor="@color/somel_text_primary" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/somel_nav_bg"
+        app:itemIconTint="@color/somel_nav_icon"
+        app:itemTextColor="@color/somel_nav_icon"
+        app:menu="@menu/bottom_nav_menu" />
+
+</LinearLayout>
